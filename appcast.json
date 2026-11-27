@@ -1,0 +1,13 @@
+{
+  "latest" : {
+    "minimumSystemVersion" : "11.0",
+    "notes" : "## 🐛 Corrections\n- **audio** : plus de grésillements en réglant le volume d'une app (#21) (1e21e03)\n\n",
+    "publishedAt" : "2026-11-27T14:21:18Z",
+    "sha256" : "f04892ce6d6ffb08c7593035b53516898e13c75537a89c8ea58658553a4066ba",
+    "signature" : "IXW+vw2GHIl5cYmNOo9VQM1FR/Qosj7YICXtGybSvnIWZHaxeKz3EH3rXxQqmF9ReFdvDNR5iXgGv7fUIBFFDQ==",
+    "size" : 1950095,
+    "url" : "https://github.com/thibaultcrn1/soundarr-releases/releases/download/v1.5.1/Soundarr-v1.5.1.zip",
+    "version" : "1.5.1"
+  },
+  "schema" : 1
+}
